@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <div class="Page">
+    <h1 class="Heading">The Meal DB Explorer</h1>
+
+    <nav class="navbar">
+      <input placeholder="Search For Meal....." class="Search"/>
+
+      <select class="selectCategory">
+        <option value="all">All Category</option>
+        <option value="Breakfast">Breakfast</option>
+        <option value="Lunch">Lunch</option>
+        <option value="Dinner">Dinner</option>
+        <option value="Snack">Snack</option>
+        <option value="Dessert">Dessert</option>
+      </select>
+
+      <select class="selectSort">
+        <option value="name-asc">Sort by Name (A-Z)</option>
+        <option value="name-desc">Sort by Name (Z-A)</option>
+        <option value="price-asc">Sort by Price (Low-High)</option>
+        <option value="price-desc">Sort by Price (High-Low)</option>
+      </select>
+    </nav>
+
+    <div class="content" id="card-container"></div>
+
+   
+    </div>
+   </div>
+<div class="pagecont">
+    <p>Showing 1-3 pages of meal</p>
+     <div class="pagination" id="pagination"></div>
+</div>
+   <script src="./script.js"></script>
+</body>
+
+</html>
